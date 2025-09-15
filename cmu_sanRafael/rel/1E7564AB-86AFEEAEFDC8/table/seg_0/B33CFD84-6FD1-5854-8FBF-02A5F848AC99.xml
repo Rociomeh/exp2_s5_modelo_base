@@ -1,0 +1,102 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B33CFD84-6FD1-5854-8FBF-02A5F848AC99" name="INSTITUCION_SALUD">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>84502475-8B7D-9921-68DC-0C0CA713B080</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="salud_id" id="FD05225B-BC1C-19D8-068C-8583482FA014">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>74672184-A757-C880-3F48-7E679298DA4E</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>CF08AF13-9AB6-19CB-067C-A5803FD6C03B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<defaultOntNull>true</defaultOntNull>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="codigo" id="39BB2BC5-57A5-871F-3885-7DC997F3A22F">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>689EC3F6-59BA-90EF-7E1A-416DF40D0D92</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>8F706CE8-C25D-FEBD-12D7-3C6A49ACAE8D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="D5879FF4-6EBB-9B11-4FCF-B3B42B615D77">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>9ECF1D97-6EA9-DF6A-CE3F-B9C561C145FC</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>1FB552B3-AFFA-9EB1-379C-815E1D0162C1</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo" id="9ADF3A90-5141-DBA0-926D-855B8D215EB2">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>078AC7D2-2DBB-B600-B16F-13C0785EF06C</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>8F706CE8-C25D-FEBD-12D7-3C6A49ACAE8D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="782AF689-7B6E-1FDC-01C8-0A4A4535C7F5" name="PK_INSTITUCION_SALUD">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>2AF73C30-3078-70A7-41F3-EB732CD7E1CE</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FD05225B-BC1C-19D8-068C-8583482FA014"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C669BCA2-EB02-D314-486A-9AD11BDA15A2" name="UQ_SALUD_COD">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>5BA599B7-ADFC-768C-80D1-E37975E73464</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="39BB2BC5-57A5-871F-3885-7DC997F3A22F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_SALUD_TIPO" directorySegmentName="seg_0" id="D3290BF2-EE76-0826-83E7-43E7C695C796">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>1B4862BA-8399-61A8-1313-5CC81E427ECC</importedID>
+<rule><![CDATA[UPPER(tipo) IN ('FONASA','ISAPRE')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

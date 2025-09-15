@@ -1,0 +1,45 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="REGION" directorySegmentName="seg_0" id="06C478AA-FAF8-731B-35F4-C71D647C9F54">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="codigo" id="A7E079D9-63DA-1887-C2D4-3507AA93C42D">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="region_id" id="B1FE667B-96A4-07FB-0E53-43827879CD01">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="nombre" id="D19B64DF-56FD-EA7C-5FC7-7F0BD1F0EB5F">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_REGION" id="29A23544-CED7-0643-D024-3131F200713A">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="UQ_REGION_COD" id="2FE30AF1-404B-C80E-8A5B-951E0386CF29">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

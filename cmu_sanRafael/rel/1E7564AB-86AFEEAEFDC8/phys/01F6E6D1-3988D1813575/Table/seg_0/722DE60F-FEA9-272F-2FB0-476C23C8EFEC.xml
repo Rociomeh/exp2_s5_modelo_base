@@ -1,0 +1,44 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="COMUNA" directorySegmentName="seg_0" id="722DE60F-FEA9-272F-2FB0-476C23C8EFEC">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="nombre" id="34F8B4AA-B702-9224-36B9-1CC00B96EE63">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="comuna_id" id="5D2E11D6-EF14-20CF-CA6F-6C766C0201C8">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="region_id" id="7CF4C697-05E4-1CF6-184B-7A74882F8FA3">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_COMUNA_REGION" id="E9E641FE-AD21-7C1B-8CAA-3A2C015C5F1E">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_COMUNA" id="5965EF9B-1C9D-6B52-15C2-A58E128AEA0A">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

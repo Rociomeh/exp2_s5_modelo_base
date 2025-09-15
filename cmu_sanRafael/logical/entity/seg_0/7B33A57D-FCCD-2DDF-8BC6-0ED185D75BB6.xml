@@ -1,0 +1,90 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="7B33A57D-FCCD-2DDF-8BC6-0ED185D75BB6" name="DERIVACION">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>17E73FF9-FE7F-7F6F-665E-0DB82D406677</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="derivacion id" id="F0361051-CEEE-2BA7-F7D7-1C61B1E9BD82">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>A506722F-3EDD-E833-4DDE-6715C2915333</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>CF08AF13-9AB6-19CB-067C-A5803FD6C03B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="atencion origen id" id="9B5E241E-B7C6-1375-C31F-FA4D4ED21C74">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>61F905F3-74B1-64E0-A44B-26712C602CA4</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<referedAttribute>B05D0B1D-4EFD-2B66-7630-1B597B3C6693</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>CF08AF13-9AB6-19CB-067C-A5803FD6C03B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="especialidad destino id" id="55F10578-27F5-C36B-5A66-5D438AEEF6B2">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>FD4580D2-8F75-7843-13A8-8679ED77B7D3</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<referedAttribute>B0DE6444-AE8B-AA38-0FD8-0B75FB557653</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>CF08AF13-9AB6-19CB-067C-A5803FD6C03B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="motivo" id="B9BDDC30-F0A5-B1CF-CC40-8B8D72B4E7B0">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>11C2A8A9-7F60-79C1-7CF9-7E69B494E80C</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>E7F282DC-13F4-5397-3B21-67B6D13FB1CD</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="2E468244-D453-51C9-F64B-5E441DB4305A" name="PK DERIVACION">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>56803B31-8CD9-9ED9-901B-9C603D69D7DA</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>F0361051-CEEE-2BA7-F7D7-1C61B1E9BD82</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

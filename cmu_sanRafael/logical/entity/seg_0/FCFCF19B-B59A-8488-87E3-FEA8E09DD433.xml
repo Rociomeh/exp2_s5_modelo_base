@@ -1,0 +1,116 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="FCFCF19B-B59A-8488-87E3-FEA8E09DD433" name="RESULTADO EXAMEN">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>7CE37833-780E-09FE-64F5-E5F7FC28CA42</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="resultado id" id="7EF29322-4FDF-A75D-B66F-799834928144">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>E710675B-2646-2F6C-4ED4-3E08B790FE71</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>CF08AF13-9AB6-19CB-067C-A5803FD6C03B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="solicitud id" id="F6CB00E1-5211-5CDD-17BE-3ADC6FC823B3">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>05321B4E-A08F-4AF0-92E1-A34BC4233CB4</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<referedAttribute>34743C52-FF1F-AA40-4319-E781D4DC1BD2</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>CF08AF13-9AB6-19CB-067C-A5803FD6C03B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha resultado" id="5B000581-7C3F-5FC5-7B5A-F4DBCCBBC772">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>FA1D3ACE-8D4D-68E4-F2A4-E6E9D735F1A2</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>92550B3C-7293-22CA-7390-BBACDF25CB89</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado" id="5EA15408-891D-F27E-FADC-D41A0DF2D20B">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>3E547469-E25D-F6A1-C937-0D7BC8733059</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>B36AA5F2-E3BD-3F9B-7628-671F1C9E1614</domain>
+<defaultValue>&apos;PENDIENTE&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="informe" id="CB58B6D8-EF6F-27F8-0E6D-1EC8929820FB">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>0F66ED01-AE7D-0BD2-5772-AC8E2D393E9C</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT028</logicalDatatype>
+<domain>34DD9519-39C7-B481-0F5B-1A49DB5E2F3C</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="6B5F1C23-C7A5-DA5F-1483-ECDD585691F0" name="PK RESULTADO EXAMEN">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>A96A6C6C-E64E-C31D-A9A6-6F98C47BFA19</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7EF29322-4FDF-A75D-B66F-799834928144</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="4ADA7355-6964-41A1-F202-752DEA672EA1" name="UQ RESULTADO SOLICITUD">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>E4AB1834-05EA-CF4A-D017-CECE752ACC36</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<usedAttributes>
+<attributeRef>F6CB00E1-5211-5CDD-17BE-3ADC6FC823B3</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9D5A0EA6-2926-125D-5949-FD68B4A35EFB" name="UNIDAD ATENCION">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>D84C197D-2E0E-1442-EFD3-02975FD6C24E</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="unidad id" id="2885B2B1-480A-1D29-38F4-EA5CA271C67D">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>5A4A8463-5E0C-AA34-39E4-081D278DF451</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>CF08AF13-9AB6-19CB-067C-A5803FD6C03B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="8CBE224B-6C9C-0134-A173-83A314A93CEB">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>143301CE-3597-0D87-33D1-0EBC691850DE</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>DFE2984C-5AFE-9881-64F2-ED90EB55AC22</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="66A863A6-0F24-6D07-D192-B77D068DA06B" name="PK UNIDAD ATENCION">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>3CD98BB3-AADD-D348-F455-1F76AD13C658</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2885B2B1-480A-1D29-38F4-EA5CA271C67D</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="53251D58-D7EF-FC8E-CAC5-A1ACFEBFCC29" name="UQ UNIDAD ATENCION NOM">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>DCD9B35E-2087-0991-09D5-2DE37965C504</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<usedAttributes>
+<attributeRef>8CBE224B-6C9C-0134-A173-83A314A93CEB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" mainViewID="A64BA890-8BFF-FCD9-079A-AA11DAF9F2D4">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:03:33 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>01F6E6D1-21D0-CFBD-ABDD-3988D1813575</selectedRDBMSSite>
+<importDDLFileStamps>
+<importDDLFileStamp class="oracle.dbtools.crest.imports.DDLFileStamp">
+<fileName>ddl_cmu_san_rafael.sql</fileName>
+<pathName>/Users/rocio/Desktop</pathName>
+<dbType>17</dbType>
+</importDDLFileStamp>
+</importDDLFileStamps>
+</relationalModel>

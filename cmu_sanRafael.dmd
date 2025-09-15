@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="cmu_sanRafael" id="BA3F9D62-B7AD-C8C0-EC98-A0216F2B5FAC" version="3.5">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:03:30 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>BA3F9D62-B7AD-C8C0-EC98-A0216F2B5FAC</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="09EBA737-BD6E-5F9E-F82B-89493AF521D6">
+<designStoragePath>/ddl_cmu_san_rafael</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

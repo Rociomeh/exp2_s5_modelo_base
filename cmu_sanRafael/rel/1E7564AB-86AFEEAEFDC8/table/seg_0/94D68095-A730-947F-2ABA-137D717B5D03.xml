@@ -1,0 +1,211 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="94D68095-A730-947F-2ABA-137D717B5D03" name="PACIENTE">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>AAC5C30F-4C4C-E40A-6B4C-4FFEFC1AA837</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="paciente_id" id="461B404C-86C5-E655-B1D9-36E6642AC1BD">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>FE2546A4-3664-EE3F-B311-6849F6598AB5</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>CF08AF13-9AB6-19CB-067C-A5803FD6C03B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<defaultOntNull>true</defaultOntNull>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="rut" id="D9C1752F-41FB-8A8B-6E4A-146F2F96AB7E">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>535C843C-19BE-CE64-5B2E-7B4C808710E6</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>11D4B09B-DEA6-C436-978D-3558E3B6315B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_completo" id="6AAA5C6F-E4DE-2FF8-8D7C-78962E1C559A">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>FADC5136-8FB1-3BF1-54AF-C10952AE06E5</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>3C1B4A55-96EB-C61E-64CF-3DD6B98D9D30</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_usuario" id="BD31E9A6-5E40-4FC7-95A6-9888720B95B3">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>E8989FCE-5BDB-D0EB-17D3-10FC0759D9BD</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>B36AA5F2-E3BD-3F9B-7628-671F1C9E1614</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sexo" id="824948FD-0C54-2E0C-659B-B83A473EA7DC">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>E54E06F9-E74B-A4DD-328F-DE6202C26198</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>7573A4EA-EA16-41A7-ED5E-74A8075C2BDC</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_nac" id="2B14D881-75C3-325F-D4B7-FB3377C210F3">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>3923E4CA-EC51-2EA6-9E5C-D9F7B70EAE1F</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>92550B3C-7293-22CA-7390-BBACDF25CB89</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion" id="2898A92B-AD36-94C6-D46F-2FDC405C30F5">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>C862345C-8A9E-29F6-4DE5-1DA663B72436</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>0C7F8D85-F82E-A3F8-D8AA-A2FBCDEE5C85</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="comuna_id" id="211EA267-07F3-50C0-9A7B-0D621F73FE46">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>FB008121-0C27-1425-F7FF-A4C00FF3616B</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>CF08AF13-9AB6-19CB-067C-A5803FD6C03B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BF6B1F3B-746B-256D-C8D0-033AC2CE27C1" referredColumn="5D2E11D6-EF14-20CF-CA6F-6C766C0201C8"/>
+</associations>
+</Column>
+<Column name="telefono" id="7A131B63-4FE5-CE2D-FDF0-AA827F4A5984">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>1CF62A65-BA9A-F037-ECCB-867513E1F273</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>52529843-DDDC-3101-7BB0-FADF0394017D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="email" id="6F768338-5039-262D-57C1-C3B254DF6F02">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>52A42F41-B908-15E0-8A9F-A7586AB03278</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>3C1B4A55-96EB-C61E-64CF-3DD6B98D9D30</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C283D883-17FA-7845-11BC-BC4758015CBC" name="PK_PACIENTE">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>FC1F8D3B-29FB-D556-0CBB-8CEAEED1BEE7</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="461B404C-86C5-E655-B1D9-36E6642AC1BD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C79E28CC-E87A-E48F-141F-0930CDC8D4E5" name="UQ_PACIENTE_RUT">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>8810F84F-741E-5C52-6B99-72EB5AD93877</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D9C1752F-41FB-8A8B-6E4A-146F2F96AB7E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F54F3D38-C011-C553-92BA-775F990B23CE" name="IDX_PACIENTE_RUT">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>08C1EF8B-BEB5-581D-5E9E-FDD51CD16AD9</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D9C1752F-41FB-8A8B-6E4A-146F2F96AB7E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C7188417-F661-2FEA-4372-5BFA25EFEB36" name="FK_PACIENTE_COMUNA">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="211EA267-07F3-50C0-9A7B-0D621F73FE46"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_PACIENTE_TIPO" directorySegmentName="seg_0" id="62E5FE43-8E2E-5D3A-3B43-E17FA4BA2287">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>AA4398B3-9559-3FB7-1760-F9A9E8496856</importedID>
+<rule><![CDATA[UPPER(tipo_usuario) IN ('ESTUDIANTE','FUNCIONARIO','EXTERNO')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_PACIENTE_SEXO" directorySegmentName="seg_0" id="972CD72B-1F75-D54F-B50D-219781BFE245">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>BFC7B393-90D5-B4B0-16B9-A05DD25C48F9</importedID>
+<rule><![CDATA[UPPER(sexo) IN ('M','F','X')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

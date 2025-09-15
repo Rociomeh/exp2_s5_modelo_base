@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_RESULTADO_SOLICITUD" directorySegmentName="seg_0" id="05321B4E-A08F-4AF0-92E1-A34BC4233CB4">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>C373B9F7-DF9E-D287-9750-DE48F41D7982</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<sourcePk>6F3D848C-328E-4B3C-9C82-97531493D6EA</sourcePk>
+<dominantRole>EFEB7941-E9E0-75B2-2886-D27D5FD7752F</dominantRole>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>EFEB7941-E9E0-75B2-2886-D27D5FD7752F</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>FCFCF19B-B59A-8488-87E3-FEA8E09DD433</targetEntity>
+<transferable>true</transferable>
+<deleteRule>CASCADE</deleteRule>
+</Relation>

@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C373B9F7-DF9E-D287-9750-DE48F41D7982" containerWithKeyObject="7CE37833-780E-09FE-64F5-E5F7FC28CA42" localFKIndex="708C3508-D029-71F0-8808-290CEA269F17" name="FK_RESULTADO_SOLICITUD">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>C1337F03-8749-B864-D9EE-DB6C852A1683</importedID>
+<referredTableLongName>SOLICITUD_EXAMEN</referredTableLongName>
+<deleteRule>CASCADE</deleteRule>
+<referredTableID>528199CD-C776-22CB-1465-117EDEA43EE9</referredTableID>
+<keyObject>41B05DA4-BF90-DAF8-50C9-ABB76284E832</keyObject>
+<referredKeyID>41B05DA4-BF90-DAF8-50C9-ABB76284E832</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>solicitud_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

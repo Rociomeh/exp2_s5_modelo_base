@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AF8520C4-5466-AA96-6149-1C1F766DA89C" name="AFP">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>B4388A20-032A-81F0-76B6-05AE493647AD</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="afp_id" id="03024732-9D3C-30CE-E8FE-136E3665E020">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>11D505BF-1C9C-55E2-7E56-94B3173588CB</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>CF08AF13-9AB6-19CB-067C-A5803FD6C03B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<defaultOntNull>true</defaultOntNull>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="codigo" id="FBE6FAE7-523A-8369-9C73-A0F25A4D6D7D">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>2B30530F-AC91-22FC-CD65-E9BF0C21FCC8</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>8F706CE8-C25D-FEBD-12D7-3C6A49ACAE8D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="0F0A7D78-8119-BD9E-A3BE-CF264579E967">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>8A421E9A-1943-FF2B-C337-643466E471E3</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>1FB552B3-AFFA-9EB1-379C-815E1D0162C1</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6DC91730-BD9D-2F24-23F6-BBE5E5AEC886" name="PK_AFP">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>B6CE4DA4-B368-F679-7B9D-C94A5BF0072C</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="03024732-9D3C-30CE-E8FE-136E3665E020"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B72F83F5-AB2E-1A38-8932-0750A6AB163D" name="UQ_AFP_COD">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>827F2212-49A8-EEE6-948D-EE01020DE8ED</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FBE6FAE7-523A-8369-9C73-A0F25A4D6D7D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

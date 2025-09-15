@@ -1,0 +1,103 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="185550E4-DF80-BDEC-AC2A-DBDF514BC244" name="PAGO_ATENCION">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>CCEBC4A4-71E0-7207-0A17-4CC198551F33</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="atencion_id" id="EB59568F-F656-CA41-F3F2-7220C24BCA37">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>C6B0CC37-3909-D90A-B95C-E05B9BACA1B8</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>CF08AF13-9AB6-19CB-067C-A5803FD6C03B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D3B5E3B6-07A4-FF7C-406B-6AFB6389ADF6" referredColumn="67E83EA9-A257-4848-24AF-5224B6055863"/>
+</associations>
+</Column>
+<Column name="monto" id="76FE6250-BFEE-718E-873C-9589DFBCF0F5">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>F987B101-BA45-13C4-78F0-038E0A5D970A</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>DC2DFDEC-E25B-8DF7-A87E-5C7B694B8FBC</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_pago_id" id="DD654A35-342D-B133-7056-C4E385168091">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>A3BFE021-4E4E-BBD6-CEDC-FE5E241D762D</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>CF08AF13-9AB6-19CB-067C-A5803FD6C03B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="51CCB05A-6A4E-9892-AC6D-F65F29AAE252" referredColumn="3D0BB744-3A40-68A1-EA6A-C85BDF240813"/>
+</associations>
+</Column>
+<Column name="fecha_pago" id="E4F15D47-394E-1BAA-1BEC-E086E59DCE86">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>09FB9A03-D2AE-378A-AB4C-04C138A4F9F1</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>92550B3C-7293-22CA-7390-BBACDF25CB89</domain>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D6A55FC3-98FE-1629-8FD7-87B3672139D7" name="PK_PAGO_ATENCION">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>1759B35D-4440-3A69-F2CE-40B1C76AE635</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EB59568F-F656-CA41-F3F2-7220C24BCA37"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="86039E30-8DE8-EF62-0DD8-7CE4B4013CDC" name="FK_PAGO_ATENCION">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EB59568F-F656-CA41-F3F2-7220C24BCA37"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="11EFE8BF-1642-F64C-A40A-4DD65A862BD7" name="FK_PAGO_TIPO">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DD654A35-342D-B133-7056-C4E385168091"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

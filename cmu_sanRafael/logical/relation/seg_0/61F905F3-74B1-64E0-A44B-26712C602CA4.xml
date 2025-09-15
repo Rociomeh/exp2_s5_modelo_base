@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_DERIV_ATENCION" directorySegmentName="seg_0" id="61F905F3-74B1-64E0-A44B-26712C602CA4">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>85B83B95-F0C4-F25B-05BD-54600B90FED9</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<sourcePk>A4DDBF88-5FD0-76DD-05D3-7B0C43391DB6</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>E0C53477-8FFA-4264-AB7C-D96816CD5593</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>7B33A57D-FCCD-2DDF-8BC6-0ED185D75BB6</targetEntity>
+<transferable>true</transferable>
+<deleteRule>CASCADE</deleteRule>
+</Relation>

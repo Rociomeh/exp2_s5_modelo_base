@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_PAGO_TIPO" directorySegmentName="seg_0" id="BA53ED61-D03B-C552-AE27-EC099F856EE6">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>51CCB05A-6A4E-9892-AC6D-F65F29AAE252</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<sourcePk>C7AC59CC-B5B3-76A0-085C-4CD06474D179</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>E8F8F224-9FAA-2C30-2BB7-6CEB2C21D32F</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>663FCDB3-F43E-FAE1-512B-BA92360B5E51</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

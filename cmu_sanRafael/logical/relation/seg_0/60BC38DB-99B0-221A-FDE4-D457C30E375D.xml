@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_MEDICO_SALUD" directorySegmentName="seg_0" id="60BC38DB-99B0-221A-FDE4-D457C30E375D">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>98C64F4E-0940-D2BF-5DEF-FE00FDFDB89B</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<sourcePk>C9DDB0BC-BD35-41F6-F98E-A7FA7094D8A2</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>396619D6-B9A3-B314-CD05-065DEFF53758</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>E247ED62-FC14-369F-0B52-5C1F510ACAFB</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

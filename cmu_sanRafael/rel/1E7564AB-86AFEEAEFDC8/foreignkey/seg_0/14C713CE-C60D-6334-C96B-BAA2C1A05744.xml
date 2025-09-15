@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="14C713CE-C60D-6334-C96B-BAA2C1A05744" containerWithKeyObject="B1C4409F-4FA8-B383-529C-A22DC53FDC43" localFKIndex="ED90DD9C-C027-D78C-FD99-1C066C0A0204" name="FK_ATENCION_PACIENTE">
+<sourceDDLFile>ddl_cmu_san_rafael.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 19:07:19 UTC</createdTime>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<importedID>E7A56E57-CA8C-D860-AD96-B30CE67F6AC3</importedID>
+<referredTableLongName>PACIENTE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>94D68095-A730-947F-2ABA-137D717B5D03</referredTableID>
+<keyObject>C283D883-17FA-7845-11BC-BC4758015CBC</keyObject>
+<referredKeyID>C283D883-17FA-7845-11BC-BC4758015CBC</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>paciente_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

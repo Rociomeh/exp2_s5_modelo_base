@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_ESPECIALIDAD_UNIDAD" directorySegmentName="seg_0" id="39A2D3C1-2649-0F89-4C9A-BD447AB864FA">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>48E38D56-46E6-B782-7851-E07AA08929DC</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<sourcePk>66A863A6-0F24-6D07-D192-B77D068DA06B</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>9D5A0EA6-2926-125D-5949-FD68B4A35EFB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>C62A7379-521C-193F-F03F-2C76AE43FAB6</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

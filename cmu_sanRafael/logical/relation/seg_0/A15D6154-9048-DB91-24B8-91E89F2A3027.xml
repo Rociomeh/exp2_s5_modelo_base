@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_SOL_EXA_EXAMEN" directorySegmentName="seg_0" id="A15D6154-9048-DB91-24B8-91E89F2A3027">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-14 23:44:26 UTC</createdTime>
+<generatorID>2F82524B-E460-EAA7-B86B-1A2BA595C2A1</generatorID>
+<ownerDesignName>cmu_sanRafael</ownerDesignName>
+<engineerTo>
+<item key="1E7564AB-D65B-929B-79D3-86AFEEAEFDC8" value="true"/>
+</engineerTo>
+<sourcePk>D638A95C-4CB0-C9D1-1C94-F1516E3CF3D1</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>2BF1E0D1-1403-A7C1-1EBC-5DFA0934063F</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>EFEB7941-E9E0-75B2-2886-D27D5FD7752F</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
